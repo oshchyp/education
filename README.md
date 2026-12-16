@@ -22,12 +22,11 @@
 
 - [Go](books/go/README.md) — От основ языка до промышленной разработки. Программа из 16 частей и 80 глав.
 - [PHP](books/php/README.md) — Когда копируется массив при присваивании?
-- [Node.js](books/nodejs/README.md) — Что задерживает обработку следующего запроса?
+- [JavaScript. Язык, браузер и Node.js](books/javascript/README.md) — От устройства языка до DOM, Event Loop и серверного приложения. 18 разделов и 130 глав.
 
 ## Веб
 
 - [HTML и CSS](books/html-css/README.md) — От устройства браузера до адаптивной CRM и дизайн-системы. Программа из 7 разделов и 30 глав.
-- [JavaScript](books/javascript/README.md) — Почему замыкание помнит локальную переменную?
 - [TypeScript](books/typescript/README.md) — Какие гарантии исчезают после компиляции?
 - [React](books/react/README.md) — Почему компонент теряет состояние при перестановке элементов?
 

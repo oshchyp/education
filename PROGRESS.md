@@ -14,9 +14,8 @@
 | [Алгоритмы и структуры данных](books/algorithms/README.md) | 0 | — | 001 · Асимптотика |
 | [Go](books/go/README.md) | 0 | — | 001 · История создания Go и проблемы разработки в Google |
 | [PHP](books/php/README.md) | 0 | — | 001 · Модель значений |
-| [Node.js](books/nodejs/README.md) | 0 | — | 001 · Event loop |
+| [JavaScript. Язык, браузер и Node.js](books/javascript/README.md) | 0 | — | 001 · История возникновения JavaScript |
 | [HTML и CSS](books/html-css/README.md) | 0 | — | 001 · Как браузер строит страницу |
-| [JavaScript](books/javascript/README.md) | 0 | — | 001 · Области видимости |
 | [TypeScript](books/typescript/README.md) | 0 | — | 001 · Структурная типизация |
 | [React](books/react/README.md) | 0 | — | 001 · Дерево компонентов |
 | [Git](books/git/README.md) | 0 | — | 001 · Blob, tree и commit |
