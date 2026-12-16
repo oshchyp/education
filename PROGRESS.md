@@ -12,7 +12,7 @@
 | [Паттерны GoF](books/patterns/README.md) | 0 | — | Композиция и наследование |
 | [PostgreSQL и SQL](books/postgresql/README.md) | 0 | — | Реляционная модель |
 | [Алгоритмы и структуры данных](books/algorithms/README.md) | 0 | — | Асимптотика |
-| [Go](books/go/README.md) | 0 | — | Типы и область видимости |
+| [Go](books/go/README.md) | 0 | — | 001. История создания Go и проблемы разработки в Google |
 | [PHP](books/php/README.md) | 0 | — | Модель значений |
 | [Node.js](books/nodejs/README.md) | 0 | — | Event loop |
 | [HTML и CSS](books/html-css/README.md) | 0 | — | Семантика HTML |
