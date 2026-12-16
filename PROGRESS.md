@@ -23,5 +23,5 @@
 | [Компьютерные сети](books/networks/README.md) | 0 | — | 001 · DNS и IP |
 | [Docker](books/docker/README.md) | 0 | — | 001 · Namespaces |
 | [CI/CD](books/ci-cd/README.md) | 0 | — | 001 · Сборка |
-| [Тестирование](books/testing/README.md) | 0 | — | 001 · Границы теста |
+| [Тестирование](books/testing/README.md) | 0 | — | 001 · История возникновения тестирования |
 | [Искусственный интеллект глазами Software Engineer](books/ai/README.md) | 0 | — | 001 · История и эволюция искусственного интеллекта |
