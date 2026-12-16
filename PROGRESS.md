@@ -16,6 +16,7 @@
 | [PHP](books/php/README.md) | 0 | — | 001 · История и эволюция PHP |
 | [JavaScript. Язык, браузер и Node.js](books/javascript/README.md) | 0 | — | 001 · История возникновения JavaScript |
 | [HTML и CSS](books/html-css/README.md) | 0 | — | 001 · Как браузер строит страницу |
+| [Angular. Архитектура и механизмы реактивных приложений](books/angular/README.md) | 0 | — | 001 · Зачем появились frontend-фреймворки |
 | [TypeScript](books/typescript/README.md) | 0 | — | 001 · Структурная типизация |
 | [React](books/react/README.md) | 0 | — | 001 · Дерево компонентов |
 | [Git](books/git/README.md) | 0 | — | 001 · Blob, tree и commit |
