@@ -25,4 +25,4 @@
 | [Docker](books/docker/README.md) | 0 | — | Namespaces |
 | [CI/CD](books/ci-cd/README.md) | 0 | — | Сборка |
 | [Тестирование](books/testing/README.md) | 0 | — | Границы теста |
-| [AI-интеграции](books/ai/README.md) | 0 | — | Контекст модели |
+| [Искусственный интеллект глазами Software Engineer](books/ai/README.md) | 0 | — | 001 · История и эволюция искусственного интеллекта |
