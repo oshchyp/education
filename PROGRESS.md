@@ -6,8 +6,7 @@
 
 | Книга | Глав | Последняя глава | Следующий шаг |
 | --- | ---: | --- | --- |
-| [CQRS](books/cqrs/README.md) | 1 | [001. От CQS к CQRS: история и инженерная проблема](books/cqrs/chapters/001-history-of-cqrs.md) | 002 · Command Query Separation — состояние, побочные эффекты и чистые функции |
-| [Архитектура программного обеспечения](books/clean-architecture/README.md) | 0 | — | 001 · Что такое архитектура программного обеспечения |
+| [Архитектура программного обеспечения](books/clean-architecture/README.md) | 1 | [178. От CQS к CQRS: история и инженерная проблема](books/clean-architecture/chapters/178-history-of-cqrs.md) | 001 · Что такое архитектура программного обеспечения · [Продолжить CQRS](books/clean-architecture/README.md#xiv-cqrs-и-разделение-моделей-чтения-и-записи) с главы 179 · Command Query Separation |
 | [Domain-Driven Design](books/ddd/README.md) | 0 | — | 001 · Единый язык |
 | [Паттерны проектирования](books/patterns/README.md) | 0 | — | 001 · От Кристофера Александера к Gang of Four |
 | [Реляционные базы данных и PostgreSQL](books/postgresql/README.md) | 0 | — | 001 · История возникновения баз данных |

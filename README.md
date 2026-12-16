@@ -8,8 +8,7 @@
 
 ## Архитектура
 
-- [CQRS](books/cqrs/README.md) — разделение моделей чтения и записи. Программа из 12 этапов.
-- [Архитектура программного обеспечения](books/clean-architecture/README.md) — SOLID, Clean Architecture и модульный монолит на PHP и Symfony. 19 разделов, 260 глав в плане.
+- [Архитектура программного обеспечения](books/clean-architecture/README.md) — SOLID, Clean Architecture, модульный монолит и CQRS на PHP и Symfony. 20 разделов, 272 глав в плане.
 - [Domain-Driven Design](books/ddd/README.md) — Где заканчивается ответственность агрегата?
 - [Паттерны проектирования](books/patterns/README.md) — Как распределять ответственность и выбирать паттерны в монолите?
 
