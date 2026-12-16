@@ -17,7 +17,7 @@
 | [JavaScript. Язык, браузер и Node.js](books/javascript/README.md) | 0 | — | 001 · История возникновения JavaScript |
 | [HTML и CSS](books/html-css/README.md) | 0 | — | 001 · Как браузер строит страницу |
 | [Angular. Архитектура и механизмы реактивных приложений](books/angular/README.md) | 0 | — | 001 · Зачем появились frontend-фреймворки |
-| [TypeScript](books/typescript/README.md) | 0 | — | 001 · Структурная типизация |
+| [TypeScript. Система типов, компиляция и проектирование приложений](books/typescript/README.md) | 0 | — | После JavaScript — 001 · История и философия TypeScript |
 | [React](books/react/README.md) | 0 | — | 001 · Дерево компонентов |
 | [Git](books/git/README.md) | 0 | — | 001 · Blob, tree и commit |
 | [Linux и Unix](books/linux/README.md) | 0 | — | 001 · Процессы |
