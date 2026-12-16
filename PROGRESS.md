@@ -6,7 +6,7 @@
 
 | Книга | Глав | Последняя глава | Следующий шаг |
 | --- | ---: | --- | --- |
-| [CQRS](books/cqrs/README.md) | 0 | — | CQS Бертрана Мейера |
+| [CQRS](books/cqrs/README.md) | 1 | [001. От CQS к CQRS: история и инженерная проблема](books/cqrs/chapters/001-history-of-cqrs.md) | 002. Command Query Separation — состояние, побочные эффекты и чистые функции |
 | [Чистая архитектура](books/clean-architecture/README.md) | 0 | — | Направление зависимостей |
 | [Domain-Driven Design](books/ddd/README.md) | 0 | — | Единый язык |
 | [Паттерны GoF](books/patterns/README.md) | 0 | — | Композиция и наследование |
