@@ -13,7 +13,7 @@
 | [Реляционные базы данных и PostgreSQL](books/postgresql/README.md) | 0 | — | 001 · История возникновения баз данных |
 | [Алгоритмы и структуры данных](books/algorithms/README.md) | 0 | — | 001 · Асимптотика |
 | [Go](books/go/README.md) | 0 | — | 001 · История создания Go и проблемы разработки в Google |
-| [PHP](books/php/README.md) | 0 | — | 001 · Модель значений |
+| [PHP](books/php/README.md) | 0 | — | 001 · История и эволюция PHP |
 | [JavaScript. Язык, браузер и Node.js](books/javascript/README.md) | 0 | — | 001 · История возникновения JavaScript |
 | [HTML и CSS](books/html-css/README.md) | 0 | — | 001 · Как браузер строит страницу |
 | [TypeScript](books/typescript/README.md) | 0 | — | 001 · Структурная типизация |
