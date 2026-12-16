@@ -26,7 +26,7 @@
 
 ## Веб
 
-- [HTML и CSS](books/html-css/README.md) — Как браузер определяет размеры блока?
+- [HTML и CSS](books/html-css/README.md) — От устройства браузера до адаптивной CRM и дизайн-системы. Программа из 7 разделов и 30 глав.
 - [JavaScript](books/javascript/README.md) — Почему замыкание помнит локальную переменную?
 - [TypeScript](books/typescript/README.md) — Какие гарантии исчезают после компиляции?
 - [React](books/react/README.md) — Почему компонент теряет состояние при перестановке элементов?
