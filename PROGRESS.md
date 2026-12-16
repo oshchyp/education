@@ -9,7 +9,7 @@
 | [CQRS](books/cqrs/README.md) | 1 | [001. От CQS к CQRS: история и инженерная проблема](books/cqrs/chapters/001-history-of-cqrs.md) | 002 · Command Query Separation — состояние, побочные эффекты и чистые функции |
 | [Чистая архитектура](books/clean-architecture/README.md) | 0 | — | 001 · Направление зависимостей |
 | [Domain-Driven Design](books/ddd/README.md) | 0 | — | 001 · Единый язык |
-| [Паттерны GoF](books/patterns/README.md) | 0 | — | 001 · Композиция и наследование |
+| [Паттерны проектирования](books/patterns/README.md) | 0 | — | 001 · От Кристофера Александера к Gang of Four |
 | [Реляционные базы данных и PostgreSQL](books/postgresql/README.md) | 0 | — | 001 · История возникновения баз данных |
 | [Алгоритмы и структуры данных](books/algorithms/README.md) | 0 | — | 001 · Асимптотика |
 | [Go](books/go/README.md) | 0 | — | 001 · История создания Go и проблемы разработки в Google |
