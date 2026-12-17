@@ -35,7 +35,7 @@
 - [Git](books/git/README.md) — Как устроен Git и как выбрать стратегию интеграции изменений в команде?
 - [Linux и устройство операционных систем для Backend Developer](books/linux/README.md) — Как Linux запускает backend-программы, распределяет ресурсы и проверяет права доступа?
 - [Компьютерные сети и устройство интернета](books/networks/README.md) — Как проследить HTTPS-запрос от браузера до приложения и найти причину сетевого сбоя в Linux?
-- [Docker](books/docker/README.md) — Как два контейнера видят разные процессы на одном ядре?
+- [Docker](books/docker/README.md) — От механизмов ядра Linux до production и собственного Container Runtime на Go. 15 разделов, 174 главы в плане.
 - [CI/CD](books/ci-cd/README.md) — Как гарантировать, что в production попал проверенный артефакт?
 
 ## Практика
