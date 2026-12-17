@@ -32,7 +32,7 @@
 
 ## Инфраструктура
 
-- [Git](books/git/README.md) — Что хранит коммит?
+- [Git](books/git/README.md) — Как устроен Git и как выбрать стратегию интеграции изменений в команде?
 - [Linux и Unix](books/linux/README.md) — Что наследует дочерний процесс?
 - [Компьютерные сети](books/networks/README.md) — Как HTTP-запрос попадает на сервер?
 - [Docker](books/docker/README.md) — Как два контейнера видят разные процессы на одном ядре?
