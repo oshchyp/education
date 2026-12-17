@@ -20,7 +20,7 @@
 | [React](books/react/README.md) | 0 | — | 001 · Дерево компонентов |
 | [Git](books/git/README.md) | 0 | — | 001 · История систем контроля версий |
 | [Linux и Unix](books/linux/README.md) | 0 | — | 001 · Процессы |
-| [Компьютерные сети](books/networks/README.md) | 0 | — | 001 · DNS и IP |
+| [Компьютерные сети и устройство интернета](books/networks/README.md) | 0 | — | 001 · История сетей, ARPANET и рождение интернета |
 | [Docker](books/docker/README.md) | 0 | — | 001 · Namespaces |
 | [CI/CD](books/ci-cd/README.md) | 0 | — | 001 · Сборка |
 | [Тестирование](books/testing/README.md) | 0 | — | 001 · История возникновения тестирования |
