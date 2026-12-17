@@ -22,6 +22,6 @@
 | [Linux и устройство операционных систем для Backend Developer](books/linux/README.md) | 0 | — | 001 · История операционных систем. Unix, GNU, Linux, POSIX |
 | [Компьютерные сети и устройство интернета](books/networks/README.md) | 0 | — | 001 · История сетей, ARPANET и рождение интернета |
 | [Docker](books/docker/README.md) | 0 | — | 001 · Проблема доставки программного обеспечения |
-| [CI/CD](books/ci-cd/README.md) | 0 | — | 001 · Сборка |
+| [DevOps Engineering](books/ci-cd/README.md) | 0 | — | 001 · История DevOps и конфликт Development и Operations |
 | [Тестирование](books/testing/README.md) | 0 | — | 001 · История возникновения тестирования |
 | [Искусственный интеллект глазами Software Engineer](books/ai/README.md) | 0 | — | 001 · История и эволюция искусственного интеллекта |
