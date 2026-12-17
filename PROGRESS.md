@@ -19,7 +19,7 @@
 | [TypeScript. Система типов, компиляция и проектирование приложений](books/typescript/README.md) | 0 | — | После JavaScript — 001 · История и философия TypeScript |
 | [React](books/react/README.md) | 0 | — | 001 · Дерево компонентов |
 | [Git](books/git/README.md) | 0 | — | 001 · История систем контроля версий |
-| [Linux и Unix](books/linux/README.md) | 0 | — | 001 · Процессы |
+| [Linux и устройство операционных систем для Backend Developer](books/linux/README.md) | 0 | — | 001 · История операционных систем. Unix, GNU, Linux, POSIX |
 | [Компьютерные сети и устройство интернета](books/networks/README.md) | 0 | — | 001 · История сетей, ARPANET и рождение интернета |
 | [Docker](books/docker/README.md) | 0 | — | 001 · Namespaces |
 | [CI/CD](books/ci-cd/README.md) | 0 | — | 001 · Сборка |
