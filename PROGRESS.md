@@ -21,7 +21,7 @@
 | [Git](books/git/README.md) | 0 | — | 001 · История систем контроля версий |
 | [Linux и устройство операционных систем для Backend Developer](books/linux/README.md) | 0 | — | 001 · История операционных систем. Unix, GNU, Linux, POSIX |
 | [Компьютерные сети и устройство интернета](books/networks/README.md) | 0 | — | 001 · История сетей, ARPANET и рождение интернета |
-| [Docker](books/docker/README.md) | 0 | — | 001 · Namespaces |
+| [Docker](books/docker/README.md) | 0 | — | 001 · Проблема доставки программного обеспечения |
 | [CI/CD](books/ci-cd/README.md) | 0 | — | 001 · Сборка |
 | [Тестирование](books/testing/README.md) | 0 | — | 001 · История возникновения тестирования |
 | [Искусственный интеллект глазами Software Engineer](books/ai/README.md) | 0 | — | 001 · История и эволюция искусственного интеллекта |
